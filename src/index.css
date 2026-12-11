@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+@import "swiper/css/effect-fade";
+@import "swiper/css/effect-cards";
+
+@theme {
+  --color-bsa-primary: #4A0E17;
+  --color-bsa-navy: #4A0E17;
+  --color-bsa-navy-dark: #2F070D;
+  --color-bsa-navy-light: #6E1A27;
+  --color-bsa-secondary: #A67721;
+  --color-bsa-accent: #DFBA62;
+  --color-bsa-yellow: #DFBA62;
+  --color-bsa-yellow-hover: #CCA347;
+  --color-bsa-green: #8F2233;
+  --color-bsa-green-hover: #741928;
+  --color-bsa-red: #B21E2B;
+  --color-bsa-gold: #B9934F;
+  --color-bsa-bg-light: #FAF5EB;
+  --color-bsa-bg-neutral: #FCF9F2;
+  --color-bsa-warmwhite: #FCF9F2;
+  --color-bsa-softgray: #F5EFE4;
+  --color-bsa-darktext: #240A0E;
+  --color-bsa-muted: #664D51;
+
+  --font-sans: Inter, sans-serif;
+  --font-heading: "Playfair Display", serif;
+  --font-body: Inter, sans-serif;
+
+  --shadow-bsa-subtle: 0 4px 20px -2px rgba(74, 14, 23, 0.08);
+  --shadow-bsa-card: 0 8px 30px -4px rgba(74, 14, 23, 0.12);
+  --shadow-bsa-elevated: 0 12px 40px -8px rgba(74, 14, 23, 0.16);
+  --shadow-bsa-soft: 0 6px 24px -4px rgba(74, 14, 23, 0.1);
+
+  --animate-fade-in: fadeIn 0.5s ease-out forwards;
+  --animate-slide-up: slideUp 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer base {
+  body {
+    background-color: #FCF9F2;
+    color: #240A0E;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FCF9F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #4A0E17;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B9934F;
+}
+
+/* Institutional Clean Classes */
+.institutional-card {
+  background: #ffffff;
+  border: 1px solid rgba(74, 14, 23, 0.08);
+  box-shadow: 0 4px 20px -2px rgba(74, 14, 23, 0.05);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.institutional-card:hover {
+  box-shadow: 0 12px 30px -5px rgba(74, 14, 23, 0.1);
+  transform: translateY(-2px);
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(
+    rgba(74, 14, 23, 0.08) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Swiper custom overrides */
+.swiper-pagination-bullet-active {
+  background-color: #4A0E17 !important;
+  width: 24px !important;
+  border-radius: 6px !important;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #4A0E17 !important;
+  background: white;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(74, 14, 23, 0.12);
+  border: 1px solid rgba(74, 14, 23, 0.12);
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}

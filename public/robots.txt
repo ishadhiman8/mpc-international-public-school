@@ -1,0 +1,5 @@
+# Robots.txt for MPC International Public School (Karmaha Dhani, District Maharajganj)
+User-agent: *
+Allow: /
+
+Sitemap: https://brightstaracademy.in/sitemap.xml
