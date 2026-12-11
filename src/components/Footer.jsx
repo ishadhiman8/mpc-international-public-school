@@ -19,10 +19,10 @@ const Footer = () => {
   return (
     <footer className="bg-bsa-primary text-white py-12 md:py-10 pb-24 sm:pb-10 border-t-4 border-bsa-accent relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* 2-Column on Mobile, 12-Column on Desktop */}
         <div className="grid grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-10 pb-6 border-b border-white/15">
-          
+
           {/* Column 1: School Identity (Full Width on Mobile) */}
           <div className="col-span-2 lg:col-span-4 space-y-4">
             <div className="flex items-center gap-3">
@@ -137,7 +137,7 @@ const Footer = () => {
                   <ArrowRight className="w-3.5 h-3.5 text-bsa-accent shrink-0" /> Photos
                 </Link>
               </li>
-             
+
               <li>
                 <Link
                   to="/news"
@@ -162,14 +162,7 @@ const Footer = () => {
                   <ArrowRight className="w-3.5 h-3.5 text-bsa-accent shrink-0" /> Contact
                 </Link>
               </li>
-               <li>
-                <Link
-                  to="/cbse"
-                  className="text-gray-300 hover:text-bsa-accent transition-colors flex items-center gap-1.5"
-                >
-                  <ArrowRight className="w-3.5 h-3.5 text-bsa-accent shrink-0" /> CBSE
-                </Link>
-              </li>
+
             </ul>
           </div>
 
@@ -193,8 +186,8 @@ const Footer = () => {
               </div>
               <div className="flex items-start gap-2.5 min-w-0">
                 <Mail className="w-4 h-4 text-bsa-accent shrink-0 mt-0.5" />
-                <a 
-                  href={`mailto:${schoolInfo.emails[0]}`} 
+                <a
+                  href={`mailto:${schoolInfo.emails[0]}`}
                   className="break-all hover:text-bsa-accent transition-colors"
                 >
                   {schoolInfo.emails[0]}

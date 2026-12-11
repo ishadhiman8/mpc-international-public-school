@@ -3,7 +3,7 @@ import image4 from "../assets/school-bus.jpg"
 
 import image1 from "../assets/lab.png"
 import image3 from "../assets/gallery/new-images/bright-star-academy-gallery-photo80.webp"
-import image5 from "../assets/gallery/new-images/bright-star-academy-gallery-photo81.webp"
+import image5 from "../assets/gallery/new-images/bright-star-academy-gallery-photo81.jpg"
 
 export const facilitiesData = [
   {

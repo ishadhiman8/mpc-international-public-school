@@ -4,7 +4,7 @@ import gallery3 from '../assets/gallery/new-images/bright-star-academy-gallery-p
 import gallery4 from '../assets/gallery/new-images/bright-star-academy-gallery-photo66.webp';
 import gallery5 from '../assets/gallery/new-images/bright-star-academy-gallery-photo79.jpg';
 import gallery6 from '../assets/gallery/new-images/bright-star-academy15.webp';
-import gallery7 from '../assets/gallery/new-images/bright-star-academy-gallery-photo81.webp';
+import gallery7 from '../assets/gallery/new-images/bright-star-academy-gallery-photo81.jpg';
 import gallery8 from '../assets/gallery/new-images/bright-star-academy-gallery-photo68.webp';
 
 export const galleryCategories = [
