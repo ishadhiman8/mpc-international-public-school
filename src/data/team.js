@@ -7,7 +7,7 @@ import sanyogitaImg from '../assets/team/Sanyogita.png';
 import swatiImg from '../assets/team/Swati-Sharma.png';
 import vaishnaviImg from '../assets/team/Vaishnavi.png';
 import varshaImg from '../assets/team/Varsha.png';
-import atgyaImg from '../assets/team/Atgya.png';
+import atgyaImg from '../assets/team/atgya.png';
 
 export const teamMembers = [
   {
